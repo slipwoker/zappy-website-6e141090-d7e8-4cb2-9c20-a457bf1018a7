@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### בית
+https://example.com
+משרד עורכי דין בוטיק להגירה לארה״ב. שיטת SMART המדעית משלבת אסטרטגיה ומחשבה מדעית למסלולי גרין קארד, EB2 NIW ו-L1. ייעוץ אסטרטגי ליזמים ואנשי מקצוע.
+
+### שיטת SMART
+https://example.com/smart-method
+גלו את שיטת SMART הייחודית: מתודולוגיה מדעית המשלבת מחשבה אסטרטגית והבנה אנושית עמוקה. הופכים תיקי הגירה למהלכים מנצחים עם best lawyers for eb2 niw.
+
+### מסלולי הגירה
+https://example.com/pathways
+בחרו את מסלול ההגירה המתאים: EB2 NIW עם business plan מקצועי, L1 ליזמים, או מסלולים נוספים. ניתוח אסטרטגי מעמיק לכל תיק ותיק לקבלת גרין קארד.
+
+### צור קשר
+https://example.com/contact
+קבעו פגישת ייעוץ אסטרטגית עם מומחי ההגירה שלנו. נבנה יחד את תוכנית ההגירה המדויקת שלכם לארה״ב עם eb2 niw business plan מנצח. צרו קשר עוד היום.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
